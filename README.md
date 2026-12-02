@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name: Abhilash B | | **Reg. No.: 26017628 | |
+| **Name: T.Aashika thamana | | **Reg. No.: 26002168 | |
 |---|---|---|---|
-| **Date: 30/11/2026 | | **Batch / Section: 26ODJ082 | |
+| **Date: 2/12/2026 | | **Batch / Section: 26ODJ084 | |
 
 ---
 
