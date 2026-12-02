@@ -2,7 +2,7 @@
 
 | **Name: T.Aashika thamana | | **Reg. No.: 26002168 | |
 |---|---|---|---|
-| **Date: 2/12/2026 | | **Batch / Section: 26ODJ084 | |
+| **Date: 2/12/2026 | | **Batch / Section: 26ODJ084 ||
 
 ---
 
