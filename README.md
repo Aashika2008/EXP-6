@@ -46,8 +46,9 @@ In practice, a small residual voltage is observed at the null position due to ca
 4. Always start each set of readings from the null position.
 
 ## CIRCUIT DIAGRAM
+<img width="736" height="1280" alt="WhatsApp Image 2026-12-03 at 7 18 17 PM" src="https://github.com/user-attachments/assets/5e806e0f-8af1-402c-a73a-105ac4f7480d" />
 
-<img width="307" height="302" alt="image" src="https://github.com/user-attachments/assets/dfe26e4c-4281-4f56-86a2-e107d3c113a3" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -118,9 +119,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ### Displacement vs output voltage (positive and negative directions)
 
-<img width="380" height="395" alt="image" src="https://github.com/user-attachments/assets/ce41ab7e-5766-4e5e-80f2-49f6ba9348a7" />
-
-<img width="365" height="327" alt="image" src="https://github.com/user-attachments/assets/38263922-4d85-47ce-a24d-f7e138258818" />
+<img width="1021" height="1272" alt="WhatsApp Image 2026-12-03 at 7 19 19 PM" src="https://github.com/user-attachments/assets/4b4dbafb-6255-46d5-a95e-d7940f11ca41" />
 
 **Figure 4:** LVDT characteristics
 
